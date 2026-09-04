@@ -1,13 +1,13 @@
 ////////////////// CHP 38-42 FUNCTIONS, SWITCH STATEMENTS, WHILE.... DO WHILE LOOPS....
 
-/* Q no 1
+//  Q no 1
 function power(a, b) {
     return Math.pow(a, b); // ya a ** b bhi use kar sakte ho
 }
 
 // Example
 console.log(power(2, 3)); // 8
-*/
+
 
 /* Q no 2
 function isLeapYear(year) {
